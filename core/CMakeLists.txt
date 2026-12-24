@@ -1,0 +1,81 @@
+# Engine-independent driving simulation. Build outside the project:
+#   cmake -G Ninja -S unreal/core -B <scratch>/build -DCMAKE_BUILD_TYPE=Release && ninja -C <scratch>/build
+cmake_minimum_required(VERSION 3.20)
+project(citydrive LANGUAGES CXX)
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+
+set(CITYDRIVE_SOURCES
+  src/Autopilot.cpp src/City.cpp src/CityFile.cpp src/Clearance.cpp src/Coach.cpp src/DetMath.cpp src/Drivers.cpp src/Json.cpp src/Lessons.cpp src/Life.cpp
+  src/Monitor.cpp src/Sim.cpp src/Street.cpp src/Traffic.cpp src/Vehicle.cpp src/OwnCar.cpp)
+list(APPEND CITYDRIVE_SOURCES src/Country.cpp)
+
+function(citydrive_library name)
+  add_library(${name} STATIC ${CITYDRIVE_SOURCES})
+  target_include_directories(${name} PUBLIC include PRIVATE src)
+  target_compile_features(${name} PUBLIC cxx_std_20)
+  if(MSVC)
+    target_compile_options(${name} PRIVATE /W4 /GR- /fp:precise)
+  else()
+    target_compile_options(${name} PRIVATE -fno-exceptions -fno-rtti -Wall -Wextra -Wshadow -Wconversion -Werror)
+    if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+      target_compile_options(${name} PRIVATE -ffp-contract=off)
+    endif()
+  endif()
+endfunction()
+
+citydrive_library(citydrive)
+
+option(CITYDRIVE_TESTS "Build the tests" ON)
+if(CITYDRIVE_TESTS)
+  # The same sources, with the last bit of sin/cos/tan/atan2/pow matched to Node on Apple silicon.
+  # Only for proving that the logic is identical to the prototype; never ship it.
+  citydrive_library(citydrive_node)
+  target_compile_definitions(citydrive_node PRIVATE CITYDRIVE_MATCH_NODE_ARM64)
+
+  add_executable(country tests/country.cpp)
+  target_link_libraries(country PRIVATE citydrive)
+  add_executable(parity tests/parity.cpp)
+  target_link_libraries(parity PRIVATE citydrive)
+  add_executable(parity_node tests/parity.cpp)
+  target_link_libraries(parity_node PRIVATE citydrive_node)
+  add_executable(unit tests/unit.cpp)
+  target_link_libraries(unit PRIVATE citydrive)
+  add_executable(cityfile tests/cityfile.cpp)
+  target_link_libraries(cityfile PRIVATE citydrive)
+  add_executable(clearance tests/clearance.cpp)
+  target_link_libraries(clearance PRIVATE citydrive)
+  add_executable(vehicle tests/vehicle.cpp)
+  target_link_libraries(vehicle PRIVATE citydrive)
+  add_executable(owncar tests/owncar.cpp)
+  target_link_libraries(owncar PRIVATE citydrive)
+  add_executable(bench tests/bench.cpp)
+  target_link_libraries(bench PRIVATE citydrive)
+
+  add_executable(citystream tests/citystream.cpp src/CityStream.cpp)
+  target_include_directories(citystream PRIVATE include)
+
+  enable_testing()
+  add_test(NAME city_stream COMMAND citystream)
+  set(CITYDRIVE_DATA ${CMAKE_CURRENT_SOURCE_DIR}/../data/clean CACHE PATH "Folder with the city data files")
+  add_test(NAME vehicle COMMAND vehicle)
+  add_test(NAME own_car COMMAND owncar ${CITYDRIVE_DATA})
+  add_test(NAME unit COMMAND unit ${CITYDRIVE_DATA})
+  add_test(NAME clearance COMMAND clearance ${CITYDRIVE_DATA})
+  find_package(ZLIB)
+  if(ZLIB_FOUND)  # drives on the real city files, by hand: see the first lines of the file
+    add_executable(clearance_city EXCLUDE_FROM_ALL tests/clearance_city.cpp src/CityStream.cpp)
+    target_link_libraries(clearance_city PRIVATE citydrive ZLIB::ZLIB)
+  endif()
+  add_test(NAME city_file COMMAND cityfile ${CMAKE_CURRENT_SOURCE_DIR}/../data/clean ${CMAKE_CURRENT_SOURCE_DIR}/../data/clean)
+  add_test(NAME country_rules COMMAND country)
+  find_program(NODE node)
+  if(NODE AND EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/../../js)  # compares with the browser version, which is not in this repository
+    set(RUNNER ${NODE} ${CMAKE_CURRENT_SOURCE_DIR}/tests/run_parity.mjs ${CMAKE_BINARY_DIR})
+    add_test(NAME empty_streets_within_1mm COMMAND ${RUNNER} ship --levels=1 --seeds=11 --max-pos=0.001)
+    if(APPLE AND CMAKE_SYSTEM_PROCESSOR STREQUAL "arm64")
+      add_test(NAME traffic_bit_identical COMMAND ${RUNNER} node --levels=3,5 --seeds=11 --exact)
+    endif()
+  endif()
+endif()
