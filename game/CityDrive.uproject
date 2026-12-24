@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "Simulation",
+	"Description": "Driving practice on real streets",
+	"Modules": [
+		{ "Name": "CityDrive", "Type": "Runtime", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "RawInput", "Enabled": true, "Optional": true, "PlatformAllowList": [ "Win64" ] }
+	],
+	"TargetPlatforms": [ "Mac", "Windows" ]
+}
