@@ -1,0 +1,17 @@
+.DS_Store
+build/
+build*/
+__pycache__/
+*.o
+*.a
+game/Binaries/
+game/Intermediate/
+game/Saved/
+game/DerivedDataCache/
+game/Content/
+*.tiles
+*.city
+*.life
+keys/
+*.blend
+*.glb
