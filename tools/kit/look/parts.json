@@ -1,0 +1,3 @@
+{"kit":"$KIT_WORK/out","tex":"$KIT_WORK/tex","assets":"$UNREAL/import/assets","res":[2000,1300],"samples":48,"limit":40,"sun":[215,40],
+"parts":[["x_ground_win:base=1","x_door:base=3:trim=1"],["x_shop:base=2","b_mod_win:wear=130","b_mod_loggia"],["b_pan_win:surface=2:trim=2:wear=150","b_pan_loggia:surface=2:trim=2"],["m_l19_win:wall=c98f4a:trim=1","m_con_win:surface=3:wall=8a4a34:trim=2:frame=2","m_con_loggia:surface=4:wall=8a9a90:trim=2"]],
+"views":[{"out":"$KIT_WORK/look/parts.png","eye":[17,-34,10],"target":[17,0,7.6],"lens":32}]}

@@ -1,0 +1,420 @@
+{
+ "about": "Corrections to the map tags of single roads, read by make_city as its 8th argument. Only what follows from the map itself (OpenStreetMap contributors, ODbL). \"was\" must still be true, or the correction is left alone. Nothing here was measured or seen on a picture.",
+ "ways": [
+  {
+   "id": 28555267,
+   "name": "Bulevardul Doctor Liviu Librescu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1436239821 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 1436239822,
+   "name": "Bulevardul Doctor Liviu Librescu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1436239821 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 689747129,
+   "name": "Calea Plevnei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1553027401 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 689747130,
+   "name": "Calea Plevnei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1553027401 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 860591793,
+   "name": "Calea Plevnei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1553027401 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 891542354,
+   "name": "Calea Plevnei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1553027401 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 891542355,
+   "name": "Calea Plevnei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1553027401 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 905997049,
+   "name": "Strada Mihail Sebastian",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1546942730 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 905997050,
+   "name": "Strada Mihail Sebastian",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1546942730 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 687207635,
+   "name": "Strada Aviator Popișteanu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23619315 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 687207636,
+   "name": "Strada Aviator Popișteanu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23619315 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 687207638,
+   "name": "Strada Aviator Popișteanu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23619315 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 687207639,
+   "name": "Strada Aviator Popișteanu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23619315 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 1430727561,
+   "name": "Strada Aviator Popișteanu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23619315 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 687207637,
+   "name": "Bulevardul Expoziției",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23554193 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 1430727560,
+   "name": "Bulevardul Expoziției",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 23554193 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 686213860,
+   "name": "Bulevardul Mareșal Alexandru Averescu",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 1458359309 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 23693293,
+   "name": "Bulevardul Bucureștii Noi",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 448278708 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 23583605,
+   "name": "Bulevardul Lacul Tei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 331920032 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 23721295,
+   "name": "Strada Soldat Vasile Croitoru",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 695657279 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 362296434,
+   "name": "Strada Turnu Măgurele",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 853255593 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 53178737,
+   "name": "Șoseaua Alexandriei",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 852397561 it is cut from (lanes=4, both directions)"
+  },
+  {
+   "id": 909156315,
+   "name": "Calea Griviței",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "one half of the road still carries the lane count of the undivided road 669015343 it is cut from (lanes=6, both directions)"
+  },
+  {
+   "id": 27012729,
+   "name": "Bulevardul Corneliu Coposu",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; the other half has 3 (way 982825171); the number counts both directions"
+  },
+  {
+   "id": 229483263,
+   "name": "Bulevardul Corneliu Coposu",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; the other half has 3 (way 241211787); the number counts both directions"
+  },
+  {
+   "id": 824566269,
+   "name": "Bulevardul Corneliu Coposu",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; the other half has 3 (way 241211787); the number counts both directions"
+  },
+  {
+   "id": 231106203,
+   "name": "Bulevardul Corneliu Coposu",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; the other half has 3 (way 241211787); the number counts both directions"
+  },
+  {
+   "id": 301226655,
+   "name": "Șoseaua Cotroceni",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; its own arrows are for 3 lanes and the other half has 3 (way 1529011461); the number counts both directions"
+  },
+  {
+   "id": 667017562,
+   "name": "Șoseaua Cotroceni",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; the pieces before and after and the other half have 3 (way 1529006658); the number counts both directions"
+  },
+  {
+   "id": 612898782,
+   "name": "Șoseaua Cotroceni",
+   "was": {
+    "lanes": "6",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "3"
+   },
+   "basis": "inferred",
+   "why": "lanes=6 on one half of a divided road; the other half has 3 (way 1529006658); the number counts both directions"
+  },
+  {
+   "id": 1466050595,
+   "name": "Șoseaua Fundeni",
+   "was": {
+    "lanes": "4",
+    "oneway": "yes"
+   },
+   "set": {
+    "lanes": "2"
+   },
+   "basis": "inferred",
+   "why": "lanes=4 on one half of a divided road; the other half and the next pieces on both ends have 2 (way 23499806); the number counts both directions"
+  },
+  {
+   "id": 665702540,
+   "name": "Strada Șerban Constantin",
+   "was": {
+    "lanes": "21"
+   },
+   "set": {
+    "lanes": ""
+   },
+   "basis": "inferred",
+   "why": "21 lanes on a one-way residential street is a slip of the keyboard; the number is dropped, not guessed"
+  }
+ ]
+}
